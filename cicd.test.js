@@ -9,5 +9,5 @@ test('checks hello cicd', () => {
 
   sendHelloWorld(req, res);
 
-  expect(res.send).toHaveBeenCalledWith("hello krishna");
+  expect(res.send).toHaveBeenCalledWith("hello cicd");
 });
